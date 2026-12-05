@@ -1,0 +1,9 @@
+Day 1 - 12/4/26 
+Make first few files and connected terminal to new git project 
+learned - basic html and css  
+need to learn - git push pull and commit well 
+- git remote -v 
+- git clone 
+- git commit 
+- python3 -m venv .venv
+next day plan: sketch dashboard, study document structure, use hardcoaded sample set first  
